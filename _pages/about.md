@@ -41,23 +41,23 @@ miscellaneous: |
 
 Hello! I’m a third-year Ph.D. student in the Department of Computer Sciences at the University of Wisconsin-Madison, where I am fortunate to be advised by Prof. [Sharon Li](https://scholar.google.com/citations?user=QSTd1oUAAAAJ&hl=en&oi=ao). Previously, I received my M.S. and B.S. degrees in Electrical and Electronic Engineering from Yonsei University, where I was advised by Prof. [Kwanghoon Sohn](https://scholar.google.com/citations?user=zEtk0QsAAAAJ&hl=en) and Prof. [Kibok Lee](https://scholar.google.com/citations?user=6wwWRdEAAAAJ&hl=en).
 
-*Humans learn from mistakes. AI agents should, too.*
+My research focuses on **safe and reliable embodied intelligence**, particularly vision-language-action (VLA) models and robotic agents. I study how robots can recognize their own limitations and use this understanding to improve their decisions and behavior in the physical world.
 
-My research focuses on building **reliable AI agents** by understanding when and why they fail and using that insight to guide their decisions. I study signals from the representations and behavior of foundation models, with applications to AI agents and robotic systems.
-
-My work connects two directions:
+My research is guided by three fundamental questions.
 
 <ul style="padding-left: 1.25rem; margin-bottom: 1.25rem;">
   <li class="mb-3">
-    <strong>(1) Understanding, detecting, and evaluating failures:</strong> anomaly and hallucination detection, uncertainty quantification, and failure analysis.
-    <small class="d-block mt-1" style="color: var(--global-text-color); opacity: 0.7; font-size: 0.875em; line-height: 1.6;">[WACV'23, CVPRW'24, 2×ICML'25, NeurIPS'25, 2×ICLR'26, 2×ACL'26, 2×NeurIPS'26, ECCVW'26]</small>
+    <strong>Failure Monitoring and Safety</strong><br>
+    How can robots anticipate, detect, and respond to failures and unsafe situations?
+  </li>
+  <li class="mb-3">
+    <strong>Test-Time Reasoning and Control</strong><br>
+    How can robots leverage reasoning, verification, and feedback to make better decisions during deployment?
   </li>
   <li>
-    <strong>(2) Using this understanding to guide decisions:</strong> verification and learning from feedback through test-time computation and post-training.
-    <small class="d-block mt-1" style="color: var(--global-text-color); opacity: 0.7; font-size: 0.875em; line-height: 1.6;">[ICML'25, NeurIPS'25, NeurIPS'26, NeurIPSW'26]</small>
+    <strong>Safe and Reliable Robot Learning</strong><br>
+    How can we develop learning algorithms that enable robots to acquire new capabilities while maintaining safety and reliability across diverse tasks and environments?
   </li>
 </ul>
-
-My broader goal is to turn failure and uncertainty signals into actionable feedback for learning and recovery, enabling agents to improve through experience in open-world environments.
 
 :mega: **I am actively seeking Summer 2027 research internship opportunities**, particularly in foundation models, AI agents, and robotics. [Please get in touch](mailto:seongheon_park@cs.wisc.edu)!
